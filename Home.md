@@ -6,6 +6,6 @@ Welcome to the Discoded wiki!
 * [MVP list](#)
 * [Schema](#)
 * [Sample State](#)
-* [Frontend routes and components](#)
+* [Frontend routes and components](https://github.com/glubgluby/Discoded/wiki/frontend-routes)
 * [Backend routes](https://github.com/glubgluby/Discoded/wiki/backend-routes)
 * [Nick's Fullstack](#)
