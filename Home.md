@@ -7,5 +7,5 @@ Welcome to the Discoded wiki!
 * [Schema](#)
 * [Sample State](#)
 * [Frontend routes and components](#)
-* [Backend routes](#)
+* [Backend routes](https://github.com/glubgluby/Discoded/wiki/backend-routes)
 * [Nick's Fullstack](#)
