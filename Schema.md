@@ -23,7 +23,7 @@
 |moderator_id|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-
+* `moderator_id` references `users`
 ## **`Channels`**
 ***
 |column-name|data-type|details
@@ -33,6 +33,8 @@
 |server_id|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* `server_id` references `servers`
+
 
 ## **`Memberships`**
 ***
@@ -41,4 +43,21 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null|
 |server_id|integer|not null|
+* `user_id` references `users`
+* `server_id` references `servers`
+
+## **`Posts`**
+***
+|column-name|data-type|details
+|-----------|---------|-------|
+|id|integer|not null, primary key|
+|author|integer|not null|
+|channel_id|integer|not null|
+|body|string|not null|
+|image|string| \ |
+* `author_id` references `users`
+* `channel_id` references `channels`
+
+
+
 
