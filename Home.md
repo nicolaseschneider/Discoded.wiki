@@ -1,8 +1,5 @@
 Welcome to the Discoded wiki!
 
-# Discoded Design Documents
-Welcome to the Discoded wiki!
-
 # Discorded Design Documents
 
 [Discoded Live](#)
