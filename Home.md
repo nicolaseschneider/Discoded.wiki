@@ -4,7 +4,7 @@ Welcome to the Discoded wiki!
 
 [Discoded Live](#)
 * [MVP list](#)
-* [Schema](#)
+* [Schema](https://github.com/glubgluby/Discoded/wiki/Schema)
 * [Sample State](#)
 * [Frontend routes and components](https://github.com/glubgluby/Discoded/wiki/frontend-routes)
 * [Backend routes](https://github.com/glubgluby/Discoded/wiki/backend-routes)
