@@ -51,7 +51,7 @@
 |column-name|data-type|details
 |-----------|---------|-------|
 |id|integer|not null, primary key|
-|author|integer|not null|
+|author_id|integer|not null|
 |channel_id|integer|not null|
 |body|string|not null|
 |image|string| \ |
