@@ -7,22 +7,28 @@ Discoded is a Discord clone that allows users to host and curate their own serve
   + Users have a username and a profile picture
   + Users can't access certain features without logging in (creating servers/sending messages)
 
-### 2. Production README (03.29.2019, 1 day)
-  + Readme for users to read about the application and test out code
 
-### 3. Hosting on Heroku (03.30.2019, 1 day)
+### 2. Hosting on Heroku (03.30.2019, 1 day)
 
-### 4. Servers (04.03.2019, 4 days)
+### 3. Servers (04.03.2019, 4 days)
   + Users can Create Servers
   + Users can send messages to the whole server
-  + Users can send images to the whole server
+  + Users can invite other users to a server
+### 4. Channels (04.04.2019, 1 day)
+  + Servers are made up of several channels.
+  + Server mods can create new channels
 
-### 5. Chat/DMs (04.05.2019, 2 days)
+### 4. Chat/DMs (04.05.2019, 2 days)
   + Users can direct message other users live within servers
   + Users can add other users as friends
   + Users can direct message their friends
 
+### 5. Production README (03.29.2019, 1 day)
+  + Readme for users to read about the application and test out code
+
 ### 6. Voice chat (BONUS)
   + Users can create voice channels in servers
 
+### 7. Bonus
+  + Users can send images to channels/dms
 
