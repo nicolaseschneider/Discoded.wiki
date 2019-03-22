@@ -18,17 +18,17 @@ Discoded is a Discord clone that allows users to host and curate their own serve
   + Servers are made up of several channels.
   + Server mods can create new channels
 
-### 4. Chat/DMs (04.05.2019, 2 days)
+### 5. Chat/DMs (04.05.2019, 2 days)
   + Users can direct message other users live within servers
   + Users can add other users as friends
   + Users can direct message their friends
 
-### 5. Production README (03.29.2019, 1 day)
+### 6. Production README (03.29.2019, 1 day)
   + Readme for users to read about the application and test out code
 
-### 6. Voice chat (BONUS)
+### 7. Voice chat (BONUS)
   + Users can create voice channels in servers
-
+  + Users can video chat in the DMs
 ### 7. Bonus
   + Users can send images to channels/dms
 
