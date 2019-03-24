@@ -1,11 +1,11 @@
 # HTML
 * GET / StaticPagesController#root
 # API Endpoints
- ## users
+ ## USERS
  * GET /api/users/:id - returns the user info for the user: username, user info, profile image and mutual servers.
  * POST /api/users - sign up
 
- ## session
+ ## SESSION
  * POST /api/session - log in
  * DELETE /api/session - log out
 
