@@ -16,11 +16,11 @@ The following routes, defined in `App`, will render compnents between `ServerBar
    * `ServerComponent`
    * `ChannelIndex`
      * `ChannelIndexItem`
- *`/channel/:channelId`
+ * `/channel/:channelId`
    * `PostIndex`
-     * `PostIndexItem`
+      * `PostIndexItem`
    * `PostForm`
- *`/users/userId`
+ * `/users/userId`
    * `ProfileComponent`
  
 
