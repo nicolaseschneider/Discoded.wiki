@@ -21,14 +21,15 @@
  * GET /api/servers/:server_id/channels - returns a list of channels (based on current server)
  * GET /api/servers/:server_id/channels/:id - returns information held on the channel (posts/users)
  * POST /api/servers/:server_id/channels - create a channel
- * PATCH /api/servers/:server_id/channels/:id - update a channel
- * DELETE /api/servers/:server_id/channels/:id - delete a channel
- * GET /api/channels/@me - returns all DM channels
- * GET /api/channels/@me/:id - returns information held on the channel (posts)
+ * POST /api/channels - create a DM
+ * PATCH /ap/channels/:id - update a channel
+ * DELETE /api/channels/:id - delete a channel
+ * GET /api/channels/ - returns all DM channels
+ * GET /api/channels/:id - returns information held on the channel (posts)
 
  ## POSTS
- * GET /api/posts - returns a collection of posts based on the channel
- * POST /api/posts - post a post
+ * GET /api/channels/:id/posts - returns a collection of posts based on the channel
+ * POST /api/channels/posts - post a post
  * DELETE /api/posts/:id - delete a post
  * PATCH /api/posts/:id - edit a post
  
