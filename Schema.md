@@ -42,9 +42,10 @@
 |-----------|---------|-------|
 |id|integer|not null, primary key|
 |user_id|integer|not null|
-|server_id|integer|not null|
+|location_id|integer|not null|
 * `user_id` references `users`
-* `server_id` references `servers`
+* `location_id` references `servers` and `channels`
+* `[user_id, location_id] unique: true`
 
 ## **`Posts`**
 ***
