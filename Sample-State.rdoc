@@ -4,52 +4,66 @@
      entities: {
                servers:{
                  4:{
-                    server_id: 4,
+                    id: 4,
                     name: "HackReactor is for chumps",
                     image_url: "https://www.incimages.com/uploaded_files/image/1940x900/getty_JF7906 
                                 001_970691970450065_47524.jpg",
                     user_ids: [0,1,2,3],
                     channel_ids: [2,3],
-                    moderator_ids: [3],
-                    DM?: False
+                    admin_id: 3
+
                     }
                  9: {
-                     server_id: 9,
+                     id: 9,
                      name: "Edison-offender",
-                     DM?: True
+
                     }
                  3: {
-                     server_id: 3,
+                     id: 3,
                      name: "Codewars Tryhards anonymous",
                      image_url: ""
-                     DM?: False
                     }
                }
                channels:{
                          2:{
+                            id: 2
                             name: voice,
                             post_ids:[]
+                            user_ids: [0,1,2,3]
+                            server_id: 4
+                            dm_ids: [0,2]
                            }
                          3:{
+                            id: 3
                             name: general,
+                            user_ids: [0,1,2,3]
                             post_ids:[1,2,3]
+                            server_id: 4
+                            user_ids: [0,1,2,3]
+                            dm_ids: [0,2]
                            }
                         }
                posts:{
                        1:{
+                           id: 0
                            author_id: 3,
                            body: "Boy am I glad I went to A/a!"
                            created_at: "03/22/2019 - 5:23 PM"
+                           channel_id: 2
                          }
                        2:{
+                           id: 1
                            author_id: 1,
                            body: "no one asked you Dave."
                            created_at: "03/22/2019 5:23 PM"
+                           channel_id: 2
                          }
                        3:{
+                           id: 2
                            author_id: 2
                            body: "dave im going to have to ban you from the server... this has gone on too long"
                            created_at: "03/22/2019 - 5:25 PM"
+                           channel_id: 2
                          }
                      }
              }
