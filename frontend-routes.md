@@ -7,7 +7,8 @@ Our components are organized like so:
 
 The following routes, defined in `App`, will render compnents between `ServerBar` and `Footer`.
  * `/`
-   * `SplashPage`
+   * `LoggedInSplashPage`
+   * `LoggedOutSplashPage`
  * `/login`
    * `SessionForm` 
  * `/signup`
